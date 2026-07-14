@@ -1,0 +1,6 @@
+{
+  "name": "Scanmarker Master Engine",
+  "description": "A premium boardroom simulator and operations planner for working capital, inventory, and cash flow forecasting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
